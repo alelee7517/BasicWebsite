@@ -1,16 +1,36 @@
-## Hi there 👋
+# My personal Website
+## Introduction
+Welcome to my personal website! This site serves as a platform to showcase my interests, skills, and experiences. Here you will find information about my background, projects, and how to get in touch with me.
 
-<!--
-**alelee7517/alelee7517** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+##Table of Contents
+1.[Home Page](#home)
+2.[Contact Me](#contact)
+3.[Project Page](#projects)
+4.[About me](#about)
 
-Here are some ideas to get you started:
+## Home Page
+This is the main page of my website. It includes:
+- A brief introduction about myself.
+- Highlights of my skills and interests.
+- Links to my projects and contact information.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact Page
+On this page, visitors can find ways to get in touch with me. It includes:
+- A contact form for direct messages.
+- My email address and social media links.
+
+## Project Page
+This section showcases my work. It features:
+- Descriptions of my projects.
+- Images or screenshots of my projects.
+
+## Technologies Used
+- **HTML5:** For structuring the content.
+- **CSS3:** For styling the website.
+- **Hosting:** Github and XAMPP
+
+## How to Navigate
+There is a main navigation menu to allow you to jump to any section on the page.
+
+## Contact Information
+- Alexrnc@icloud.com
