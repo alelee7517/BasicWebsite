@@ -34,3 +34,4 @@ There is a main navigation menu to allow you to jump to any section on the page.
 
 ## Contact Information
 - Alexrnc@icloud.com
+<img width="1913" height="1198" alt="image" src="https://github.com/user-attachments/assets/44e6260a-5cab-4632-a126-c711e0d17436" />
